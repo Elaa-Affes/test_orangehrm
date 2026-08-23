@@ -1,0 +1,36 @@
+2026-08-20 01:35:24,066 | conftest             | INFO     | Browser chromium launched
+2026-08-20 01:35:46,508 | time_page            | INFO     | Ouverture de Punch In/Out
+2026-08-20 01:35:46,509 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:35:58,446 | conftest             | ERROR    | Test failed: test_punch_in_and_out. Screenshot captured.
+2026-08-20 01:36:16,347 | time_page            | INFO     | Ouverture de Punch In/Out
+2026-08-20 01:36:16,347 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:36:28,846 | conftest             | ERROR    | Test failed: test_punch_in_and_out. Screenshot captured.
+2026-08-20 01:36:46,010 | time_page            | INFO     | Ouverture de My Records
+2026-08-20 01:36:46,011 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:36:59,909 | conftest             | ERROR    | Test failed: test_view_my_attendance_records. Screenshot captured.
+2026-08-20 01:37:16,950 | time_page            | INFO     | Ouverture de My Records
+2026-08-20 01:37:16,950 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:37:31,906 | conftest             | ERROR    | Test failed: test_view_my_attendance_records. Screenshot captured.
+2026-08-20 01:37:46,512 | time_page            | INFO     | Ouverture de Customers
+2026-08-20 01:37:46,513 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:37:59,873 | conftest             | ERROR    | Test failed: test_add_new_customer. Screenshot captured.
+2026-08-20 01:38:16,143 | time_page            | INFO     | Ouverture de Customers
+2026-08-20 01:38:16,144 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:38:30,904 | conftest             | ERROR    | Test failed: test_add_new_customer. Screenshot captured.
+2026-08-20 01:38:49,468 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:39:07,320 | conftest             | ERROR    | Test failed: test_view_projects_page. Screenshot captured.
+2026-08-20 01:39:26,159 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:39:44,245 | conftest             | ERROR    | Test failed: test_view_projects_page. Screenshot captured.
+2026-08-20 01:40:00,322 | time_page            | INFO     | Ouverture de My Timesheets
+2026-08-20 01:40:00,322 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:40:12,817 | conftest             | ERROR    | Test failed: test_view_my_timesheet. Screenshot captured.
+2026-08-20 01:40:30,308 | time_page            | INFO     | Ouverture de My Timesheets
+2026-08-20 01:40:30,309 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:40:42,283 | conftest             | ERROR    | Test failed: test_view_my_timesheet. Screenshot captured.
+2026-08-20 01:40:56,808 | time_page            | INFO     | Ouverture de My Timesheets
+2026-08-20 01:40:56,809 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:41:08,965 | conftest             | ERROR    | Test failed: test_edit_button_visible. Screenshot captured.
+2026-08-20 01:41:24,994 | time_page            | INFO     | Ouverture de My Timesheets
+2026-08-20 01:41:24,994 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:41:38,064 | conftest             | ERROR    | Test failed: test_edit_button_visible. Screenshot captured.
+2026-08-20 01:41:38,177 | conftest             | INFO     | Browser closed

@@ -1,0 +1,20 @@
+2026-08-19 23:54:16,948 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-19 23:54:22,867 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-19 23:54:22,921 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-19 23:54:22,951 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-19 23:54:33,136 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-19 23:54:38,973 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-19 23:54:39,005 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-19 23:54:39,034 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-19 23:54:48,478 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-19 23:54:54,695 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-19 23:54:54,731 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-19 23:54:54,758 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-19 23:55:04,211 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-19 23:55:09,909 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-19 23:55:09,945 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-19 23:55:09,972 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-19 23:55:19,401 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-19 23:55:25,403 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-19 23:55:25,437 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-19 23:55:25,464 | LoginPage            | INFO     | Clicking element: button[type='submit']

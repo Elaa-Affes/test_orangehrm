@@ -1,0 +1,22 @@
+2026-08-23 00:49:22,922 | RecruitmentPage      | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+2026-08-23 00:49:31,024 | RecruitmentPage      | INFO     | Clicking element: button:has-text('Add')
+2026-08-23 00:49:36,361 | RecruitmentPage      | INFO     | Filling input[name='firstName']
+2026-08-23 00:49:36,383 | RecruitmentPage      | INFO     | Filling input[name='lastName']
+2026-08-23 00:49:36,391 | RecruitmentPage      | INFO     | Filling div.oxd-input-group:has(label:has-text('Email')) input
+2026-08-23 00:49:36,987 | RecruitmentPage      | INFO     | Clicking element: button[type='submit']
+2026-08-23 00:49:44,043 | RecruitmentPage      | INFO     | Candidate added: Patrick Durham
+2026-08-23 00:49:58,067 | RecruitmentPage      | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+2026-08-23 00:50:06,208 | RecruitmentPage      | INFO     | Clicking element: button:has-text('Add')
+2026-08-23 00:50:08,526 | RecruitmentPage      | INFO     | Filling input[name='firstName']
+2026-08-23 00:50:08,558 | RecruitmentPage      | INFO     | Filling input[name='lastName']
+2026-08-23 00:50:08,566 | RecruitmentPage      | INFO     | Clicking element: button[type='submit']
+2026-08-23 00:50:24,282 | RecruitmentPage      | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+2026-08-23 00:50:43,327 | RecruitmentPage      | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+2026-08-23 00:50:48,357 | RecruitmentPage      | INFO     | Clicking element: button:has-text('Add')
+2026-08-23 00:50:52,661 | RecruitmentPage      | INFO     | Filling input[name='firstName']
+2026-08-23 00:50:52,685 | RecruitmentPage      | INFO     | Filling input[name='lastName']
+2026-08-23 00:50:52,692 | RecruitmentPage      | INFO     | Filling div.oxd-input-group:has(label:has-text('Email')) input
+2026-08-23 00:50:53,300 | RecruitmentPage      | INFO     | Clicking element: button[type='submit']
+2026-08-23 00:51:00,337 | RecruitmentPage      | INFO     | Candidate added: Cameron Mclaughlin
+2026-08-23 00:51:00,337 | RecruitmentPage      | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+2026-08-23 00:51:08,437 | RecruitmentPage      | INFO     | Clicking element: button:has-text('Shortlist')

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+venv/
+.env
+
+# Reports
+reports/screenshots/
+reports/videos/
+reports/html_reports/
+
+# IDE
+.vscode/
+.idea/

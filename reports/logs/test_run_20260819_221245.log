@@ -1,0 +1,8 @@
+2026-08-19 22:12:45,479 | RecruitmentPage      | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+2026-08-19 22:12:54,176 | RecruitmentPage      | INFO     | Clicking element: button:has-text('Add')
+2026-08-19 22:12:59,558 | RecruitmentPage      | INFO     | Filling input[name='firstName']
+2026-08-19 22:12:59,592 | RecruitmentPage      | INFO     | Filling input[name='lastName']
+2026-08-19 22:12:59,624 | RecruitmentPage      | INFO     | Filling div.oxd-input-group:has(label:has-text('Email')) input
+2026-08-19 22:13:00,275 | RecruitmentPage      | INFO     | Clicking element: button[type='submit']
+2026-08-19 22:13:07,349 | RecruitmentPage      | INFO     | Candidate added: Tammy Mendez
+2026-08-19 22:13:29,844 | RecruitmentPage      | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates

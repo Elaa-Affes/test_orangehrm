@@ -1,0 +1,4 @@
+2026-08-23 00:12:57,968 | conftest             | INFO     | Browser chromium launched
+2026-08-23 00:20:11,424 | conftest             | ERROR    | Test failed: test_forgot_password_link_visible. Screenshot captured.
+2026-08-23 00:21:00,236 | conftest             | ERROR    | Test failed: test_forgot_password_link_visible. Screenshot captured.
+2026-08-23 00:32:33,436 | conftest             | INFO     | Browser closed

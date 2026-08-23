@@ -1,0 +1,22 @@
+2026-08-19 22:10:46,724 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-19 22:10:51,972 | PIMPage              | INFO     | Clicking element: button:has-text('Add')
+2026-08-19 22:10:54,346 | PIMPage              | INFO     | Filling input[name='firstName']
+2026-08-19 22:10:54,410 | PIMPage              | INFO     | Filling input[name='lastName']
+2026-08-19 22:10:54,448 | PIMPage              | INFO     | Clicking element: button[type='submit']
+2026-08-19 22:11:01,563 | PIMPage              | INFO     | Employee added: Brittany Moore (ID: 0393)
+2026-08-19 22:11:16,648 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-19 22:11:21,977 | PIMPage              | INFO     | Clicking element: button:has-text('Add')
+2026-08-19 22:11:24,386 | PIMPage              | INFO     | Filling input[name='firstName']
+2026-08-19 22:11:24,449 | PIMPage              | INFO     | Filling input[name='lastName']
+2026-08-19 22:11:24,485 | PIMPage              | INFO     | Clicking element: button[type='submit']
+2026-08-19 22:11:31,585 | PIMPage              | INFO     | Employee added: Richard Wilson (ID: 0394)
+2026-08-19 22:11:31,585 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-19 22:11:42,261 | PIMPage              | INFO     | Clicking element: i.oxd-icon.bi-trash
+2026-08-19 22:11:44,367 | PIMPage              | INFO     | Clicking element: button:has-text('Yes, Delete')
+2026-08-19 22:12:04,885 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-19 22:12:10,191 | PIMPage              | INFO     | Clicking element: button:has-text('Add')
+2026-08-19 22:12:12,619 | PIMPage              | INFO     | Filling input[name='firstName']
+2026-08-19 22:12:12,692 | PIMPage              | INFO     | Filling input[name='lastName']
+2026-08-19 22:12:12,728 | PIMPage              | INFO     | Clicking element: button[type='submit']
+2026-08-19 22:12:19,830 | PIMPage              | INFO     | Employee added: Paige Blankenship (ID: 0395)
+2026-08-19 22:12:19,830 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList

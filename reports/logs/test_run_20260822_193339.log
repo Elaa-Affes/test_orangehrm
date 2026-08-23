@@ -1,0 +1,8 @@
+2026-08-22 19:33:48,479 | conftest             | INFO     | Browser chromium launched
+2026-08-22 19:34:18,579 | time_page            | INFO     | Ouverture de My Records
+2026-08-22 19:34:18,579 | time_page            | INFO     | Navigation vers le module Time
+2026-08-22 19:34:23,452 | conftest             | ERROR    | Test failed: test_view_my_attendance_records. Screenshot captured.
+2026-08-22 19:34:47,092 | time_page            | INFO     | Ouverture de My Records
+2026-08-22 19:34:47,092 | time_page            | INFO     | Navigation vers le module Time
+2026-08-22 19:34:52,105 | conftest             | ERROR    | Test failed: test_view_my_attendance_records. Screenshot captured.
+2026-08-22 19:34:52,211 | conftest             | INFO     | Browser closed

@@ -1,0 +1,4 @@
+2026-08-23 18:46:10,625 | conftest             | INFO     | Browser chromium launched
+2026-08-23 19:38:21,462 | conftest             | ERROR    | Test failed: test_logout_and_relogin. Screenshot captured.
+2026-08-23 19:38:24,094 | conftest             | ERROR    | Test failed: test_forgot_password_link_visible. Screenshot captured.
+2026-08-23 19:39:06,403 | conftest             | ERROR    | Test failed: test_forgot_password_flow. Screenshot captured.

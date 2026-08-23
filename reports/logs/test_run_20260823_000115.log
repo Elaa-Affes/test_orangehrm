@@ -1,0 +1,4 @@
+2026-08-23 00:01:20,097 | conftest             | INFO     | Browser chromium launched
+2026-08-23 00:20:11,521 | conftest             | ERROR    | Test failed: test_view_projects_page. Screenshot captured.
+2026-08-23 00:21:07,357 | conftest             | ERROR    | Test failed: test_view_projects_page. Screenshot captured.
+2026-08-23 00:21:40,459 | conftest             | INFO     | Browser closed

@@ -1,0 +1,21 @@
+2026-08-22 19:28:49,474 | conftest             | INFO     | Browser chromium launched
+2026-08-22 19:29:09,819 | time_page            | INFO     | Ouverture de Punch In/Out
+2026-08-22 19:29:09,819 | time_page            | INFO     | Navigation vers le module Time
+2026-08-22 19:29:14,834 | time_page            | INFO     | Tentative de Punch In
+2026-08-22 19:29:14,841 | time_page            | INFO     | Tentative de Punch Out
+2026-08-22 19:29:32,423 | time_page            | INFO     | Ouverture de My Records
+2026-08-22 19:29:32,423 | time_page            | INFO     | Navigation vers le module Time
+2026-08-22 19:29:40,165 | conftest             | ERROR    | Test failed: test_view_my_attendance_records. Screenshot captured.
+2026-08-22 19:29:58,006 | time_page            | INFO     | Ouverture de My Records
+2026-08-22 19:29:58,006 | time_page            | INFO     | Navigation vers le module Time
+2026-08-22 19:30:05,364 | conftest             | ERROR    | Test failed: test_view_my_attendance_records. Screenshot captured.
+2026-08-22 19:30:20,264 | time_page            | INFO     | Ouverture de Customers
+2026-08-22 19:30:20,264 | time_page            | INFO     | Navigation vers le module Time
+2026-08-22 19:30:23,200 | time_page            | INFO     | Ajout du client: Customer Clements-Hess
+2026-08-22 19:30:43,267 | time_page            | INFO     | Ouverture de Projects
+2026-08-22 19:30:43,268 | time_page            | INFO     | Navigation vers le module Time
+2026-08-22 19:31:01,349 | time_page            | INFO     | Ouverture de My Timesheets
+2026-08-22 19:31:01,350 | time_page            | INFO     | Navigation vers le module Time
+2026-08-22 19:31:20,309 | time_page            | INFO     | Ouverture de My Timesheets
+2026-08-22 19:31:20,310 | time_page            | INFO     | Navigation vers le module Time
+2026-08-22 19:31:23,560 | conftest             | INFO     | Browser closed

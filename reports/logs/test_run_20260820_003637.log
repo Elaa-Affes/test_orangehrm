@@ -1,0 +1,22 @@
+2026-08-20 00:36:37,399 | RecruitmentPage      | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+2026-08-20 00:36:46,135 | RecruitmentPage      | INFO     | Clicking element: button:has-text('Add')
+2026-08-20 00:36:51,511 | RecruitmentPage      | INFO     | Filling input[name='firstName']
+2026-08-20 00:36:51,542 | RecruitmentPage      | INFO     | Filling input[name='lastName']
+2026-08-20 00:36:51,575 | RecruitmentPage      | INFO     | Filling div.oxd-input-group:has(label:has-text('Email')) input
+2026-08-20 00:36:52,222 | RecruitmentPage      | INFO     | Clicking element: button[type='submit']
+2026-08-20 00:36:59,280 | RecruitmentPage      | INFO     | Candidate added: Tracy Wolfe
+2026-08-20 00:37:13,942 | RecruitmentPage      | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+2026-08-20 00:37:22,458 | RecruitmentPage      | INFO     | Clicking element: button:has-text('Add')
+2026-08-20 00:37:24,859 | RecruitmentPage      | INFO     | Filling input[name='firstName']
+2026-08-20 00:37:24,918 | RecruitmentPage      | INFO     | Filling input[name='lastName']
+2026-08-20 00:37:24,954 | RecruitmentPage      | INFO     | Clicking element: button[type='submit']
+2026-08-20 00:37:42,090 | RecruitmentPage      | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+2026-08-20 00:38:02,547 | RecruitmentPage      | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+2026-08-20 00:38:08,098 | RecruitmentPage      | INFO     | Clicking element: button:has-text('Add')
+2026-08-20 00:38:12,469 | RecruitmentPage      | INFO     | Filling input[name='firstName']
+2026-08-20 00:38:12,529 | RecruitmentPage      | INFO     | Filling input[name='lastName']
+2026-08-20 00:38:12,557 | RecruitmentPage      | INFO     | Filling div.oxd-input-group:has(label:has-text('Email')) input
+2026-08-20 00:38:13,212 | RecruitmentPage      | INFO     | Clicking element: button[type='submit']
+2026-08-20 00:38:20,291 | RecruitmentPage      | INFO     | Candidate added: Whitney Mckinney
+2026-08-20 00:38:20,291 | RecruitmentPage      | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+2026-08-20 00:38:28,848 | RecruitmentPage      | INFO     | Clicking element: button:has-text('Shortlist')

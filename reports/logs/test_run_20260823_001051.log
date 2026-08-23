@@ -1,0 +1,49 @@
+2026-08-23 00:10:51,247 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-23 00:10:56,557 | PIMPage              | INFO     | Clicking element: button:has-text('Add')
+2026-08-23 00:10:58,938 | PIMPage              | INFO     | Filling input[name='firstName']
+2026-08-23 00:10:59,018 | PIMPage              | INFO     | Filling input[name='lastName']
+2026-08-23 00:10:59,059 | PIMPage              | INFO     | Clicking element: button[type='submit']
+2026-08-23 00:11:06,151 | PIMPage              | INFO     | Employee added: Melanie Glenn (ID: 0408)
+2026-08-23 00:11:26,098 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-23 00:11:31,391 | PIMPage              | INFO     | Clicking element: button:has-text('Add')
+2026-08-23 00:11:33,756 | PIMPage              | INFO     | Filling input[name='firstName']
+2026-08-23 00:11:33,825 | PIMPage              | INFO     | Filling input[name='lastName']
+2026-08-23 00:11:33,864 | PIMPage              | INFO     | Filling input[name='middleName']
+2026-08-23 00:11:33,913 | PIMPage              | INFO     | Clicking element: button[type='submit']
+2026-08-23 00:11:41,002 | PIMPage              | INFO     | Employee added: Katherine Cooper (ID: 0409)
+2026-08-23 00:11:59,359 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-23 00:12:04,265 | PIMPage              | INFO     | Clicking element: button:has-text('Add')
+2026-08-23 00:12:06,645 | PIMPage              | INFO     | Clicking element: button[type='submit']
+2026-08-23 00:12:25,325 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-23 00:12:30,406 | PIMPage              | INFO     | Clicking element: button:has-text('Add')
+2026-08-23 00:12:32,724 | PIMPage              | INFO     | Filling input[name='firstName']
+2026-08-23 00:12:32,775 | PIMPage              | INFO     | Filling input[name='lastName']
+2026-08-23 00:12:32,799 | PIMPage              | INFO     | Clicking element: button[type='submit']
+2026-08-23 00:12:39,860 | PIMPage              | INFO     | Employee added: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA Test (ID: 0411)
+2026-08-23 00:12:55,123 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-23 00:12:59,991 | PIMPage              | INFO     | Clicking element: button:has-text('Add')
+2026-08-23 00:13:02,365 | PIMPage              | INFO     | Filling input[name='firstName']
+2026-08-23 00:13:02,433 | PIMPage              | INFO     | Filling input[name='lastName']
+2026-08-23 00:13:02,474 | PIMPage              | INFO     | Clicking element: button[type='submit']
+2026-08-23 00:13:09,572 | PIMPage              | INFO     | Employee added: Christopher Reed (ID: 0413)
+2026-08-23 00:13:09,572 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-23 00:13:19,950 | PIMPage              | INFO     | Clicking element: i.oxd-icon.bi-trash
+2026-08-23 00:13:22,047 | PIMPage              | INFO     | Clicking element: button:has-text('Yes, Delete')
+2026-08-23 00:13:45,733 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-23 00:13:51,133 | PIMPage              | INFO     | Clicking element: button:has-text('Add')
+2026-08-23 00:13:53,526 | PIMPage              | INFO     | Filling input[name='firstName']
+2026-08-23 00:13:53,589 | PIMPage              | INFO     | Filling input[name='lastName']
+2026-08-23 00:13:53,626 | PIMPage              | INFO     | Clicking element: button[type='submit']
+2026-08-23 00:14:00,720 | PIMPage              | INFO     | Employee added: Jackson Espinoza (ID: 0418)
+2026-08-23 00:14:00,720 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-23 00:14:11,110 | PIMPage              | INFO     | Clicking element: i.oxd-icon.bi-pencil-fill
+2026-08-23 00:14:13,517 | PIMPage              | INFO     | Filling input[name='firstName']
+2026-08-23 00:14:13,584 | PIMPage              | INFO     | Clicking element: button[type='submit']
+2026-08-23 00:14:35,459 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-23 00:14:40,910 | PIMPage              | INFO     | Clicking element: button:has-text('Add')
+2026-08-23 00:14:43,285 | PIMPage              | INFO     | Filling input[name='firstName']
+2026-08-23 00:14:43,356 | PIMPage              | INFO     | Filling input[name='lastName']
+2026-08-23 00:14:43,392 | PIMPage              | INFO     | Clicking element: button[type='submit']
+2026-08-23 00:14:50,483 | PIMPage              | INFO     | Employee added: Nancy Fisher (ID: 0421)
+2026-08-23 00:14:50,483 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-08-23 00:15:16,795 | PIMPage              | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList

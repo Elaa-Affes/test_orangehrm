@@ -1,0 +1,93 @@
+2026-08-23 18:46:17,360 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:46:26,948 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:46:26,991 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:46:27,011 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:46:41,037 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:46:46,292 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:46:46,312 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:46:46,330 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:47:03,167 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:47:08,666 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:47:08,686 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:47:08,700 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:47:22,943 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:47:29,473 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:47:29,493 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:47:29,510 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:47:43,546 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:47:48,926 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:47:48,945 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:47:48,961 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:47:58,311 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:48:03,605 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:48:03,629 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:48:03,648 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:48:13,064 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:48:18,291 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:48:18,311 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:48:18,326 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:48:27,805 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:48:33,124 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:48:33,144 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:48:33,167 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:48:42,534 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:48:49,255 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:48:49,292 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:48:49,318 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:48:58,744 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:49:06,154 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:49:06,199 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:49:06,234 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:49:23,012 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:49:30,315 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:49:30,331 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:49:30,343 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:49:47,625 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:49:53,217 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:49:53,251 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:49:53,280 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:50:07,622 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:50:13,160 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:50:13,192 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:50:13,219 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:50:27,543 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:50:33,265 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:50:33,298 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:50:33,323 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:50:42,707 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:50:49,226 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:50:49,266 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:50:49,292 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:50:58,839 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:51:04,288 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:51:04,330 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:51:04,374 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:51:13,934 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:51:19,327 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:51:19,372 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:51:19,408 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:51:29,439 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:51:35,335 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:51:35,358 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:51:35,375 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:51:44,676 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:51:50,174 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:51:50,207 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:51:50,237 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:51:57,313 | LoginPage            | INFO     | Clicking element: span.oxd-userdropdown-tab
+2026-08-23 18:51:59,434 | LoginPage            | INFO     | Clicking element: a:has-text('Logout')
+2026-08-23 18:52:07,486 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 18:52:13,132 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 18:52:13,182 | LoginPage            | INFO     | Filling input[name='password']
+2026-08-23 18:52:13,242 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 18:52:21,125 | LoginPage            | INFO     | Clicking element: span.oxd-userdropdown-tab
+2026-08-23 18:52:23,242 | LoginPage            | INFO     | Clicking element: a:has-text('Logout')
+2026-08-23 19:38:23,528 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 19:38:23,783 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 19:38:26,307 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 19:38:39,031 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 19:38:45,148 | LoginPage            | INFO     | Clicking element: p.oxd-text:has-text('Forgot your password?')
+2026-08-23 19:38:47,562 | LoginPage            | INFO     | Filling input[name='username']
+2026-08-23 19:38:47,661 | LoginPage            | INFO     | Clicking element: button[type='submit']
+2026-08-23 19:39:05,766 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-08-23 19:39:10,681 | LoginPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login

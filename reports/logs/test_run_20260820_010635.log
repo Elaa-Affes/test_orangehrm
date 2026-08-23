@@ -1,0 +1,35 @@
+2026-08-20 01:06:38,950 | conftest             | INFO     | Browser chromium launched
+2026-08-20 01:07:00,277 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:07:01,926 | time_page            | INFO     | Ouverture de Punch In/Out
+2026-08-20 01:07:04,563 | time_page            | INFO     | Punch In avec note: Test automation - Punch In
+2026-08-20 01:07:05,121 | conftest             | ERROR    | Test failed: test_punch_in_and_out. Screenshot captured.
+2026-08-20 01:07:21,328 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:07:22,980 | time_page            | INFO     | Ouverture de Punch In/Out
+2026-08-20 01:07:25,562 | time_page            | INFO     | Punch In avec note: Test automation - Punch In
+2026-08-20 01:07:25,810 | conftest             | ERROR    | Test failed: test_punch_in_and_out. Screenshot captured.
+2026-08-20 01:07:41,667 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:09:14,004 | conftest             | ERROR    | Test failed: test_view_my_attendance_records. Screenshot captured.
+2026-08-20 01:09:30,802 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:11:02,909 | conftest             | ERROR    | Test failed: test_view_my_attendance_records. Screenshot captured.
+2026-08-20 01:11:17,086 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:11:18,788 | time_page            | INFO     | Ouverture de Customers
+2026-08-20 01:11:20,616 | time_page            | INFO     | Ajout du client: Customer Richardson, Evans and Anthony
+2026-08-20 01:12:51,514 | conftest             | ERROR    | Test failed: test_add_new_customer. Screenshot captured.
+2026-08-20 01:13:08,179 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:13:09,772 | time_page            | INFO     | Ouverture de Customers
+2026-08-20 01:13:11,206 | time_page            | INFO     | Ajout du client: Customer Fernandez, Warren and Frazier
+2026-08-20 01:14:42,076 | conftest             | ERROR    | Test failed: test_add_new_customer. Screenshot captured.
+2026-08-20 01:14:58,547 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:15:15,464 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:15:17,117 | time_page            | INFO     | Ouverture de My Timesheets
+2026-08-20 01:16:47,341 | conftest             | ERROR    | Test failed: test_view_my_timesheet. Screenshot captured.
+2026-08-20 01:17:03,337 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:17:04,957 | time_page            | INFO     | Ouverture de My Timesheets
+2026-08-20 01:18:35,187 | conftest             | ERROR    | Test failed: test_view_my_timesheet. Screenshot captured.
+2026-08-20 01:18:49,838 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:18:53,226 | time_page            | INFO     | Ouverture de My Timesheets
+2026-08-20 01:20:23,432 | conftest             | ERROR    | Test failed: test_edit_button_visible. Screenshot captured.
+2026-08-20 01:20:40,002 | time_page            | INFO     | Navigation vers le module Time
+2026-08-20 01:20:41,576 | time_page            | INFO     | Ouverture de My Timesheets
+2026-08-20 01:22:11,801 | conftest             | ERROR    | Test failed: test_edit_button_visible. Screenshot captured.
+2026-08-20 01:22:11,844 | conftest             | INFO     | Browser closed

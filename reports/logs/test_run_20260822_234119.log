@@ -1,0 +1,5 @@
+2026-08-22 23:41:19,929 | AdminPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers
+2026-08-22 23:41:41,317 | AdminPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers
+2026-08-22 23:41:45,962 | AdminPage            | INFO     | Clicking element: button:has-text('Add')
+2026-08-22 23:42:05,267 | AdminPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers
+2026-08-22 23:42:25,744 | AdminPage            | INFO     | Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewSystemUsers
