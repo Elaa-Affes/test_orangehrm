@@ -82,14 +82,34 @@ pipeline {
                 '''
             }
         }
+
+        stage('Generate Per-Feature Reports') {
+            steps {
+                bat '''
+                    call %VENV_DIR%\\Scripts\\activate.bat
+                    if not exist %REPORT_DIR% mkdir %REPORT_DIR%
+                    for /d %%D in (tests\\test_*) do (
+                        echo ========================================
+                        echo Running tests for %%D
+                        echo ========================================
+                        %PYTHON% -m pytest %%D ^
+                            --html=%REPORT_DIR%\\report_%%~nD.html ^
+                            --self-contained-html ^
+                            -v --tb=short
+                        if errorlevel 1 echo WARNING: %%D had failures, continuing...
+                    )
+                    exit /b 0
+                '''
+            }
+        }
     }
 
     post {
         always {
-            // 1. Graphiques et tendances des tests dans Jenkins
+            // Graphiques de tendance Jenkins
             junit testResults: 'reports/html_reports/junit_*.xml', allowEmptyResults: true
 
-            // 2. Rapports HTML interactifs (pytest-html)
+            // Tous les rapports HTML (globaux + par module)
             publishHTML([
                 allowMissing: false,
                 alwaysLinkToLastBuild: true,
@@ -99,7 +119,7 @@ pipeline {
                 reportName: 'Test Reports'
             ])
 
-            // 3. Screenshots d'erreur archivés
+            // Screenshots
             archiveArtifacts artifacts: 'reports/screenshots/**/*.png', allowEmptyArchive: true
         }
 
