@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        PYTHON_VERSION = '3.11'
+        PYTHON = 'C:\\Users\\elaaa\\Documents\\python\\python.exe'
         VENV_DIR = 'venv'
         REPORT_DIR = 'reports\\html_reports'
         SCREENSHOT_DIR = 'reports\\screenshots'
@@ -18,7 +18,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 checkout scm
-                bat 'python --version'
+                bat '%PYTHON% --version'
             }
         }
 
@@ -26,12 +26,12 @@ pipeline {
             steps {
                 bat '''
                     if not exist %VENV_DIR% (
-                        python -m venv %VENV_DIR%
+                        %PYTHON% -m venv %VENV_DIR%
                     )
                     call %VENV_DIR%\\Scripts\\activate.bat
-                    python -m pip install --upgrade pip
+                    %PYTHON% -m pip install --upgrade pip
                     pip install -r requirements.txt
-                    playwright install chromium
+                    %PYTHON% -m playwright install chromium
                 '''
             }
         }
@@ -42,7 +42,7 @@ pipeline {
                     call %VENV_DIR%\\Scripts\\activate.bat
                     if not exist %REPORT_DIR% mkdir %REPORT_DIR%
                     if not exist %SCREENSHOT_DIR% mkdir %SCREENSHOT_DIR%
-                    python -m pytest tests\\ -m smoke ^
+                    %PYTHON% -m pytest tests\\ -m smoke ^
                         --html=%REPORT_DIR%\\report_smoke.html ^
                         --self-contained-html ^
                         -v --tb=short
@@ -55,7 +55,7 @@ pipeline {
                 bat '''
                     call %VENV_DIR%\\Scripts\\activate.bat
                     if not exist %REPORT_DIR% mkdir %REPORT_DIR%
-                    python -m pytest tests\\ -m regression ^
+                    %PYTHON% -m pytest tests\\ -m regression ^
                         --html=%REPORT_DIR%\\report_regression.html ^
                         --self-contained-html ^
                         --numprocesses=4 ^
@@ -70,7 +70,7 @@ pipeline {
                 bat '''
                     call %VENV_DIR%\\Scripts\\activate.bat
                     if not exist %REPORT_DIR% mkdir %REPORT_DIR%
-                    python -m pytest tests\\ ^
+                    %PYTHON% -m pytest tests\\ ^
                         --html=%REPORT_DIR%\\report_full.html ^
                         --self-contained-html ^
                         --numprocesses=4 ^
@@ -89,7 +89,7 @@ pipeline {
                         bat """
                             call %VENV_DIR%\\Scripts\\activate.bat
                             if not exist %REPORT_DIR% mkdir %REPORT_DIR%
-                            python -m pytest tests\\${featureName} ^
+                            %PYTHON% -m pytest tests\\${featureName} ^
                                 --html=%REPORT_DIR%\\report_${featureName}.html ^
                                 --self-contained-html ^
                                 -v --tb=short || exit 0
