@@ -67,22 +67,6 @@ pipeline {
             }
         }
 
-        stage('Run Full Test Suite') {
-            steps {
-                bat '''
-                    call %VENV_DIR%\\Scripts\\activate.bat
-                    if not exist %REPORT_DIR% mkdir %REPORT_DIR%
-                    %PYTHON% -m pytest tests\\ ^
-                        --html=%REPORT_DIR%\\report_full.html ^
-                        --self-contained-html ^
-                        --junitxml=%REPORT_DIR%\\junit_full.xml ^
-                        --numprocesses=4 ^
-                        --reruns=2 ^
-                        -v --tb=short
-                '''
-            }
-        }
-
         stage('Generate Per-Feature Reports') {
             steps {
                 bat '''
@@ -106,10 +90,8 @@ pipeline {
 
     post {
         always {
-            // Graphiques de tendance Jenkins
             junit testResults: 'reports/html_reports/junit_*.xml', allowEmptyResults: true
 
-            // Tous les rapports HTML (globaux + par module)
             publishHTML([
                 allowMissing: false,
                 alwaysLinkToLastBuild: true,
@@ -119,7 +101,6 @@ pipeline {
                 reportName: 'Test Reports'
             ])
 
-            // Screenshots
             archiveArtifacts artifacts: 'reports/screenshots/**/*.png', allowEmptyArchive: true
         }
 
