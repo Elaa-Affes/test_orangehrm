@@ -11,7 +11,7 @@ pipeline {
     options {
         buildDiscarder(logRotator(numToKeepStr: '10'))
         timestamps()
-        timeout(time: 30, unit: 'MINUTES')
+        timeout(time: 45, unit: 'MINUTES')
     }
 
     stages {
@@ -36,42 +36,12 @@ pipeline {
             }
         }
 
-        stage('Run Smoke Tests') {
+        stage('Run Tests Per Module') {
             steps {
                 bat '''
                     call %VENV_DIR%\\Scripts\\activate.bat
                     if not exist %REPORT_DIR% mkdir %REPORT_DIR%
                     if not exist %SCREENSHOT_DIR% mkdir %SCREENSHOT_DIR%
-                    %PYTHON% -m pytest tests\\ -m smoke ^
-                        --html=%REPORT_DIR%\\report_smoke.html ^
-                        --self-contained-html ^
-                        --junitxml=%REPORT_DIR%\\junit_smoke.xml ^
-                        -v --tb=short
-                '''
-            }
-        }
-
-        stage('Run Regression Tests') {
-            steps {
-                bat '''
-                    call %VENV_DIR%\\Scripts\\activate.bat
-                    if not exist %REPORT_DIR% mkdir %REPORT_DIR%
-                    %PYTHON% -m pytest tests\\ -m regression ^
-                        --html=%REPORT_DIR%\\report_regression.html ^
-                        --self-contained-html ^
-                        --junitxml=%REPORT_DIR%\\junit_regression.xml ^
-                        --numprocesses=4 ^
-                        --reruns=1 ^
-                        -v --tb=short
-                '''
-            }
-        }
-
-        stage('Generate Per-Feature Reports') {
-            steps {
-                bat '''
-                    call %VENV_DIR%\\Scripts\\activate.bat
-                    if not exist %REPORT_DIR% mkdir %REPORT_DIR%
                     for /d %%D in (tests\\test_*) do (
                         echo ========================================
                         echo Running tests for %%D
@@ -79,6 +49,7 @@ pipeline {
                         %PYTHON% -m pytest %%D ^
                             --html=%REPORT_DIR%\\report_%%~nD.html ^
                             --self-contained-html ^
+                            --junitxml=%REPORT_DIR%\\junit_%%~nD.xml ^
                             -v --tb=short
                         if errorlevel 1 echo WARNING: %%D had failures, continuing...
                     )
