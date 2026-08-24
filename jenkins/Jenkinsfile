@@ -4,8 +4,8 @@ pipeline {
     environment {
         PYTHON_VERSION = '3.11'
         VENV_DIR = 'venv'
-        REPORT_DIR = 'reports/html_reports'
-        SCREENSHOT_DIR = 'reports/screenshots'
+        REPORT_DIR = 'reports\\html_reports'
+        SCREENSHOT_DIR = 'reports\\screenshots'
     }
 
     options {
@@ -18,16 +18,18 @@ pipeline {
         stage('Checkout') {
             steps {
                 checkout scm
-                sh 'python3 --version'
+                bat 'python --version'
             }
         }
 
         stage('Setup Environment') {
             steps {
-                sh '''
-                    python3 -m venv ${VENV_DIR}
-                    source ${VENV_DIR}/bin/activate
-                    pip install --upgrade pip
+                bat '''
+                    if not exist %VENV_DIR% (
+                        python -m venv %VENV_DIR%
+                    )
+                    call %VENV_DIR%\\Scripts\\activate.bat
+                    python -m pip install --upgrade pip
                     pip install -r requirements.txt
                     playwright install chromium
                 '''
@@ -36,12 +38,13 @@ pipeline {
 
         stage('Run Smoke Tests') {
             steps {
-                sh '''
-                    source ${VENV_DIR}/bin/activate
-                    mkdir -p ${REPORT_DIR} ${SCREENSHOT_DIR}
-                    pytest tests/ -m smoke \
-                        --html=${REPORT_DIR}/report_smoke.html \
-                        --self-contained-html \
+                bat '''
+                    call %VENV_DIR%\\Scripts\\activate.bat
+                    if not exist %REPORT_DIR% mkdir %REPORT_DIR%
+                    if not exist %SCREENSHOT_DIR% mkdir %SCREENSHOT_DIR%
+                    python -m pytest tests\\ -m smoke ^
+                        --html=%REPORT_DIR%\\report_smoke.html ^
+                        --self-contained-html ^
                         -v --tb=short
                 '''
             }
@@ -49,13 +52,14 @@ pipeline {
 
         stage('Run Regression Tests') {
             steps {
-                sh '''
-                    source ${VENV_DIR}/bin/activate
-                    pytest tests/ -m regression \
-                        --html=${REPORT_DIR}/report_regression.html \
-                        --self-contained-html \
-                        --numprocesses=4 \
-                        --reruns=1 \
+                bat '''
+                    call %VENV_DIR%\\Scripts\\activate.bat
+                    if not exist %REPORT_DIR% mkdir %REPORT_DIR%
+                    python -m pytest tests\\ -m regression ^
+                        --html=%REPORT_DIR%\\report_regression.html ^
+                        --self-contained-html ^
+                        --numprocesses=4 ^
+                        --reruns=1 ^
                         -v --tb=short
                 '''
             }
@@ -63,13 +67,14 @@ pipeline {
 
         stage('Run Full Test Suite') {
             steps {
-                sh '''
-                    source ${VENV_DIR}/bin/activate
-                    pytest tests/ \
-                        --html=${REPORT_DIR}/report_full.html \
-                        --self-contained-html \
-                        --numprocesses=4 \
-                        --reruns=2 \
+                bat '''
+                    call %VENV_DIR%\\Scripts\\activate.bat
+                    if not exist %REPORT_DIR% mkdir %REPORT_DIR%
+                    python -m pytest tests\\ ^
+                        --html=%REPORT_DIR%\\report_full.html ^
+                        --self-contained-html ^
+                        --numprocesses=4 ^
+                        --reruns=2 ^
                         -v --tb=short
                 '''
             }
@@ -77,16 +82,20 @@ pipeline {
 
         stage('Generate Per-Feature Reports') {
             steps {
-                sh '''
-                    source ${VENV_DIR}/bin/activate
-                    for dir in tests/test_*; do
-                        feature=$(basename $dir)
-                        pytest $dir \
-                            --html=${REPORT_DIR}/report_${feature}.html \
-                            --self-contained-html \
-                            -v --tb=short || true
-                    done
-                '''
+                script {
+                    def testDirs = findFiles(glob: 'tests/test_*')
+                    for (dir in testDirs) {
+                        def featureName = dir.name
+                        bat """
+                            call %VENV_DIR%\\Scripts\\activate.bat
+                            if not exist %REPORT_DIR% mkdir %REPORT_DIR%
+                            python -m pytest tests\\${featureName} ^
+                                --html=%REPORT_DIR%\\report_${featureName}.html ^
+                                --self-contained-html ^
+                                -v --tb=short || exit 0
+                        """
+                    }
+                }
             }
         }
     }
@@ -105,10 +114,10 @@ pipeline {
             cleanWs(deleteDirs: true, notFailBuild: true)
         }
         failure {
-            slackSend(color: 'danger', message: "Build Failed: ${env.JOB_NAME} #${env.BUILD_NUMBER}")
+            echo "Build Failed: ${env.JOB_NAME} #${env.BUILD_NUMBER}"
         }
         success {
-            slackSend(color: 'good', message: "Build Success: ${env.JOB_NAME} #${env.BUILD_NUMBER}")
+            echo "Build Success: ${env.JOB_NAME} #${env.BUILD_NUMBER}"
         }
     }
 }
