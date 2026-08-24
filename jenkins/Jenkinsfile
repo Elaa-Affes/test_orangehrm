@@ -45,6 +45,7 @@ pipeline {
                     %PYTHON% -m pytest tests\\ -m smoke ^
                         --html=%REPORT_DIR%\\report_smoke.html ^
                         --self-contained-html ^
+                        --junitxml=%REPORT_DIR%\\junit_smoke.xml ^
                         -v --tb=short
                 '''
             }
@@ -58,6 +59,7 @@ pipeline {
                     %PYTHON% -m pytest tests\\ -m regression ^
                         --html=%REPORT_DIR%\\report_regression.html ^
                         --self-contained-html ^
+                        --junitxml=%REPORT_DIR%\\junit_regression.xml ^
                         --numprocesses=4 ^
                         --reruns=1 ^
                         -v --tb=short
@@ -73,35 +75,21 @@ pipeline {
                     %PYTHON% -m pytest tests\\ ^
                         --html=%REPORT_DIR%\\report_full.html ^
                         --self-contained-html ^
+                        --junitxml=%REPORT_DIR%\\junit_full.xml ^
                         --numprocesses=4 ^
                         --reruns=2 ^
                         -v --tb=short
                 '''
             }
         }
-
-        stage('Generate Per-Feature Reports') {
-            steps {
-                script {
-                    def testDirs = findFiles(glob: 'tests/test_*')
-                    for (dir in testDirs) {
-                        def featureName = dir.name
-                        bat """
-                            call %VENV_DIR%\\Scripts\\activate.bat
-                            if not exist %REPORT_DIR% mkdir %REPORT_DIR%
-                            %PYTHON% -m pytest tests\\${featureName} ^
-                                --html=%REPORT_DIR%\\report_${featureName}.html ^
-                                --self-contained-html ^
-                                -v --tb=short || exit 0
-                        """
-                    }
-                }
-            }
-        }
     }
 
     post {
         always {
+            // 1. Graphiques et tendances des tests dans Jenkins
+            junit testResults: 'reports/html_reports/junit_*.xml', allowEmptyResults: true
+
+            // 2. Rapports HTML interactifs (pytest-html)
             publishHTML([
                 allowMissing: false,
                 alwaysLinkToLastBuild: true,
@@ -110,12 +98,15 @@ pipeline {
                 reportFiles: '*.html',
                 reportName: 'Test Reports'
             ])
+
+            // 3. Screenshots d'erreur archivés
             archiveArtifacts artifacts: 'reports/screenshots/**/*.png', allowEmptyArchive: true
-            cleanWs(deleteDirs: true, notFailBuild: true)
         }
+
         failure {
             echo "Build Failed: ${env.JOB_NAME} #${env.BUILD_NUMBER}"
         }
+
         success {
             echo "Build Success: ${env.JOB_NAME} #${env.BUILD_NUMBER}"
         }
